@@ -148,18 +148,16 @@ A curated list of the best open-source AI fraud detection & prevention software,
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The dedicated AI in fraud management and detection market is valued at roughly **$14.7B–$17.5B (2025–2026)** within a broader Fraud Detection & Prevention sector of **$40B–$70B**, growing at an ~18%–19.6% CAGR. The sector is **moderately fragmented**: while major payment networks and legacy risk heavyweights hold strong enterprise share, rapid shifts toward agentic AI traffic, deepfakes, and specialized vertical needs continuously sustain a diverse ecosystem of agile, specialized SaaS platforms.
 
-* [Stripe Radar](https://stripe.com) - Machine-learning fraud prevention suite built directly into Stripe, trained on billions of global transactions to block card testing and chargebacks.
-
-* [Sift](https://sift.com) - AI-powered Digital Trust & Safety platform protecting businesses against payment fraud, account takeover (ATO), content abuse, and promo abuse.
-
-* [Forter](https://forter.com) - Real-time e-commerce fraud prevention platform providing instant approve/decline decisions, chargeback protection, and abuse prevention across the buyer journey.
-
-* [Riskified](https://riskified.com) - AI-driven e-commerce fraud and risk intelligence platform offering guaranteed chargeback protection, account security, and policy abuse prevention.
-
-* [Signifyd](https://signifyd.com) - Commerce protection platform combining machine learning, big data, and financial guarantees to automate order approval and prevent friendly fraud.
-
-* [Sardine](https://sardine.ai) - AI risk platform unifying device intelligence, behavioral biometrics, KYC/AML compliance, and real-time payment fraud prevention for fintechs.
-
-* [SEON](https://seon.io) - Fraud prevention and AML compliance platform leveraging real-time digital footprint analysis (email, phone, IP), device fingerprinting, and white-box ML.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Stripe Radar](https://stripe.com) | Machine-learning fraud prevention suite built directly into Stripe, trained on billions of global transactions to block card testing and chargebacks. | **Radar Standard:** $0.05/screened tx (or $10/mo); **Plus:** $0.07/tx ($14/mo); **Pro:** $0.09/tx ($20/mo) | **Free forever (Radar Lite):** AI card-payment & card-testing protection only (no custom rules, lists, or non-card methods) | ~$159B valuation (Feb 2026); ~$6.8B est. 2025 revenue |
+| [Forter](https://forter.com) | Real-time e-commerce fraud prevention platform providing instant approve/decline decisions, chargeback protection, and abuse prevention across the buyer journey. | Custom enterprise contracts priced by GMV & transaction volume (no public list price) | No free plan or self-serve trial; sales-led product demo & custom ROI analysis only | $3B valuation; ~$110M–$200M est. revenue |
+| [Riskified](https://riskified.com) | AI-driven e-commerce fraud and risk intelligence platform offering guaranteed chargeback protection, account security, and policy abuse prevention. | Commission-based: ~0.7%–5% per approved/guaranteed order (free app install on Shopify/Shift4Shop) | No free plan or traditional free trial; free to install on Shopify/Shift4Shop, sales-led demo/evaluation | ~$1.40B market cap (NYSE: RSKD); ~$340M–$401M TTM revenue |
+| [Signifyd](https://signifyd.com) | Commerce protection platform combining machine learning, big data, and financial guarantees to automate order approval and prevent friendly fraud. | Starts at ~$1,500/mo per storefront + ~0.8% of protected GMV (~$1,000/yr basic directory entry) | **14-day to 30-day free trial** (via Shopify/BigCommerce) to test integration & dashboard | $1.34B valuation; ~$100M–$290M+ est. revenue |
+| [Sift](https://sift.com) | AI-powered Digital Trust & Safety platform protecting businesses against payment fraud, account takeover (ATO), content abuse, and promo abuse. | Starts around ~$500/mo (~$0.06/API call; median enterprise contract ~$150,000/yr) | No free plan or self-serve trial; sales-led product demo & customized sandbox evaluation only | $1B+ valuation; ~$100M–$150M+ est. revenue |
+| [Sardine](https://sardine.ai) | AI risk platform unifying device intelligence, behavioral biometrics, KYC/AML compliance, and real-time payment fraud prevention for fintechs. | Starts around ~$15,000/yr minimum commitment (median enterprise ~$93,000–$95,000/yr) | No free plan or self-serve trial; sales-led demo & scoped sandbox evaluation only | $660M valuation (Feb 2025 Series C) |
+| [SEON](https://seon.io) | Fraud prevention and AML compliance platform leveraging real-time digital footprint analysis (email, phone, IP), device fingerprinting, and white-box ML. | **Starter Plan:** $699/mo (includes 2,500 fraud checks/mo, up to 10 users, 50 custom rules) | No permanent free plan; **30-day free trial** via Shopify or upon sales request | $500M valuation (Series B); ~$89.8M est. revenue |
